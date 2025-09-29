@@ -1,0 +1,62 @@
+ Advanced Data Analytics Lessons
+
+🔹 Lesson 1: Big Data Handling with PySpark
+===========================================
+Summary:
+PySpark enables distributed computing for large datasets.
+RDDs & DataFrames
+Transformations vs Actions
+Parallel processing across clusters
+
+Example:
+Analyzing 100M+ transaction logs in retail using PySpark DataFrames.
+
+
+🔹 Lesson 2: Advanced Statistics – Chi-Square Test
+================================================
+Summary:
+Chi-square test checks the relationship between categorical variables.
+Null hypothesis → no relationship
+High chi-square value → reject null
+
+Example:
+Testing whether gender impacts product preference in survey data.
+
+
+🔹 Lesson 3: SQL – Query Optimization
+========================================
+Summary:
+Optimizing queries improves performance.
+Use indexes
+Avoid SELECT *
+Optimize joins with EXPLAIN
+
+Example:
+Reducing a 15s SQL query to 2s by indexing customer_id.
+
+
+🔹 Lesson 4: Data Visualization – Heatmaps
+===========================================
+Summary:
+Heatmaps show intensity of data values with color gradients.
+Great for correlation matrices
+Useful for website click heatmaps
+
+Example:
+A customer purchase correlation heatmap reveals which products are often bought together.
+
+
+🔹 Lesson 5: Case Study – Healthcare Analytics
+=============================================
+Summary:
+Steps:
+-------
+Clean patient records
+Apply chi-square to test disease-drug relationship
+Optimize SQL queries for faster hospital report generation
+Use heatmaps for disease correlation visualization
+
+Example:
+Hospital reduced diagnosis time by 20% with data-driven insights.
+
+
